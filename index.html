@@ -546,6 +546,28 @@ footer{background:var(--teal-800);color:rgba(255,255,255,.7);padding:50px 0 26px
 #partners .factory-visit{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--brand,#2456a6);}
 
 #partners .partner-logo img.logo-rounded{border-radius:12px;}
+
+#leaffield{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;}
+#leaffield .leaf{position:absolute;top:-8vh;will-change:transform,opacity;animation:leaf-fall linear infinite;filter:drop-shadow(0 3px 6px rgba(90,50,10,.12));}
+#leaffield .leaf svg{display:block;width:100%;height:100%;}
+html[data-theme="dark"] #leaffield{opacity:.55;}
+@keyframes leaf-fall{
+  0%{transform:translate(0,-8vh) rotate(0deg);opacity:0;}
+  6%{opacity:1;}
+  92%{opacity:1;}
+  100%{transform:translate(var(--drift,40px),112vh) rotate(var(--spin,320deg));opacity:0;}
+}
+@media (prefers-reduced-motion: reduce){#leaffield{display:none;}}
+
+
+.season-banner{background:linear-gradient(90deg,var(--amber-600),var(--amber-500));color:#fff;position:relative;z-index:50;}
+.season-banner-inner{display:flex;align-items:center;justify-content:center;gap:12px;padding:9px 16px;flex-wrap:wrap;text-align:center;}
+.season-ico{font-size:17px;line-height:1;}
+.season-text{font-size:13.5px;font-weight:600;letter-spacing:.01em;}
+.season-btn{background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.5);color:#fff;font-size:12.5px;font-weight:700;padding:5px 14px;border-radius:999px;cursor:pointer;transition:background .2s ease;white-space:nowrap;}
+.season-btn:hover{background:rgba(255,255,255,.34);}
+@media (max-width:560px){.season-text{font-size:12.5px;}.season-banner-inner{padding:8px 12px;gap:8px;}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"ANT GROUP mahsulotlari","numberOfItems":29,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Product","name":"Макс Гроуз","alternateName":["Max Grouz"],"description":"Рост — Развитие — Мышцы. Комплекс на основе L-аргинина, L-карнитина, L-орнитина, молозива и витамина B6 естественным образом поддерживает рост и физическое развитие ребёнка.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":2,"item":{"@type":"Product","name":"Вундеркидс","alternateName":["Wonderkids"],"description":"Из серии «5 Героев» — успех у каждого ребёнка. Мультивитаминный комплекс в форме жевательного мармелада для полноценного физического, умственного и эмоционального развития ребёнка.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":3,"item":{"@type":"Product","name":"Храпик","alternateName":["Hrapik"],"description":"Жевательный мармелад с мелатонином, пиридоксином (витамин B6) и экстрактом страстоцвета, способствующий улучшению качества сна у детей.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":4,"item":{"@type":"Product","name":"Эстенора","alternateName":["Estenora"],"description":"Жевательный мармелад на основе витамина A, биотина, цинка и других витаминно-минеральных компонентов, поддерживающий здоровье кожи, волос и ногтей у детей старшего возраста.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":5,"item":{"@type":"Product","name":"Окулютик","alternateName":["Okulutik"],"description":"Жевательный мармелад с лютеином, зеаксантином и астаксантином, а также селеном и витаминами A и E, разработанный для поддержки здоровья глаз у детей.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":6,"item":{"@type":"Product","name":"Бонигамми","alternateName":["Bonigammi"],"description":"Жевательный мультивитаминный мармелад с широким витаминно-минеральным составом, разработанный для полноценного физического и интеллектуального развития ребёнка.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":7,"item":{"@type":"Product","name":"Аминокидс","alternateName":["Aminokids"],"description":"Комплекс в форме капель для приёма внутрь, содержащий L-лизин, L-лейцин, L-валин и другие незаменимые аминокислоты, а также витамин C.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":8,"item":{"@type":"Product","name":"Nitazode","alternateName":[],"description":"Активное вещество — нитазоксанид. Перед применением хорошо встряхните. Применяется только по назначению и под контролем врача.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":9,"item":{"@type":"Product","name":"Климон Нью","alternateName":["Klimon New"],"description":"Биологически активная добавка, разработанная для поддержания общего самочувствия женщин в период естественных гормональных изменений. Не является лекарственным средством.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":10,"item":{"@type":"Product","name":"Menosof","alternateName":[],"description":"Фитоэстрогены (соевые изофлавоны и экстракт пассифлоры), обогащённые коралловым кальцием, магнием и витамином D3 — для поддержки самочувствия женщин в период менопаузы. Производитель: Gricar Chemical, Италия.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":11,"item":{"@type":"Product","name":"Delicato","alternateName":[],"description":"Средство для наружного применения с антисептическим и увлажняющим действием, способствующее восстановлению слизистой оболочки.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":12,"item":{"@type":"Product","name":"Fertowom","alternateName":[],"description":"Не содержит сахара, соли или крахмала. Капсулированный комплекс, разработанный для естественной поддержки репродуктивной функции у женщин. Производитель: GNB Pharmaceuticals.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":13,"item":{"@type":"Product","name":"Норменс","alternateName":["Normens"],"description":"Биологически активная добавка, предназначенная для поддержки общего самочувствия женщины в течение цикла. Не является лекарственным средством.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":14,"item":{"@type":"Product","name":"Инобель","alternateName":["Inobel"],"description":"Соотношение миоинозитола, Д-хиро-инозитола и фолиевой кислоты разработано для поддержки репродуктивного и метаболического здоровья женщин.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":15,"item":{"@type":"Product","name":"Fertoman","alternateName":[],"description":"Не содержит сахара, соли или крахмала. Капсулированный комплекс, разработанный для естественной поддержки репродуктивной функции у мужчин. Производитель: GNB Pharmaceuticals.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":16,"item":{"@type":"Product","name":"Озембер","alternateName":["Ozember"],"description":"Биологически активная добавка на основе берберина, альфа-липоевой кислоты и фумарата железа, поддерживающая обмен веществ и энергетический обмен. Не является лекарственным средством.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":17,"item":{"@type":"Product","name":"Ноогам","alternateName":["Noogam"],"description":"Витаминно-минеральный комплекс, разработанный для поддержки внимания, памяти и умственной активности.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":18,"item":{"@type":"Product","name":"ЭСПА 10","alternateName":["ESPA 10"],"description":"Активное вещество — эсциталопрам. Таблетки, покрытые плёночной оболочкой. Применяется строго по рецепту и под контролем врача, самолечение недопустимо. Производитель: Biofarma.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":19,"item":{"@type":"Product","name":"ЭСПА 20","alternateName":["ESPA 20"],"description":"Активное вещество — эсциталопрам. Таблетки, покрытые плёночной оболочкой. Применяется строго по рецепту и под контролем врача, самолечение недопустимо. Производитель: Biofarma.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":20,"item":{"@type":"Product","name":"Соларен","alternateName":["Solaren"],"description":"Комплекс на основе экстрактов клюквы и толокнянки, D-маннозы, а также цитратов натрия и калия, естественным образом поддерживающий здоровье мочевыводящих путей.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":21,"item":{"@type":"Product","name":"Ливерон","alternateName":["Liveron"],"description":"Биологически активная добавка, содержащая глутатион, орнитин, инозитол, холин и витамин E, поддерживающая клетки печени.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":22,"item":{"@type":"Product","name":"Левостом","alternateName":["Levostom"],"description":"Биологически активная добавка, разработанная для поддержки сердечно-сосудистой системы и работы мозга.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":23,"item":{"@type":"Product","name":"D-Spray","alternateName":[],"description":"Добавка в форме спрея на основе холекальциферола (витамин D3), без подсластителей, красителей и консервантов. Рекомендуемая доза — 1 спрей в день.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":24,"item":{"@type":"Product","name":"Flex Joint","alternateName":[],"description":"Содержит сульфат глюкозамина, MSM, гиалуроновую кислоту и хондроитин, а также витамин C, D3, цинк, медь, марганец и другие минералы — комплекс для поддержки подвижности и здоровья суставов. Не содержит сахара, соли и крахмала. Производитель: GNB Pharmaceuticals.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":25,"item":{"@type":"Product","name":"Киднейфит","alternateName":["Kidneyfit"],"description":"Капли для приёма внутрь на основе экстрактов клюквы и виноградных косточек, витамина C и эфирного масла лаванды, поддерживающие здоровье мочевыводящих путей. БАД, не является лекарством. Производитель: GNB (Турция).","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":26,"item":{"@type":"Product","name":"Аминодропс","alternateName":["Aminodrops"],"description":"Капли для приёма внутрь на основе комплекса аминокислот, поддерживающие физическое и умственное развитие детей. БАД, не является лекарством.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":27,"item":{"@type":"Product","name":"Ноогам Кидс","alternateName":["Noogam Kids"],"description":"Капли для приёма внутрь на основе ГАМК, цитидин-5-монофосфата и других компонентов, поддерживающие внимание, память и умственную активность у детей. Производитель: Gricar Chemical S.R.L., Италия.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":28,"item":{"@type":"Product","name":"Когнивит","alternateName":["Cognivit"],"description":"Капли для приёма внутрь на основе цитиколина, ГАМК, глицина и витаминов группы B, поддерживающие концентрацию, память и интеллектуальную деятельность. БАД, не является лекарством.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}},{"@type":"ListItem","position":29,"item":{"@type":"Product","name":"Габесат Мезилат","alternateName":["Gabexate Mesilate"],"description":"Активное вещество — габексат мезилат. Порошок и растворитель для приготовления раствора для внутривенных инфузий. Применяется строго по назначению врача и под медицинским наблюдением в условиях стационара. Производитель: Bioindustria L.I.M., Италия.","brand":{"@type":"Brand","name":"ANT GROUP"},"url":"https://antgroup.uz/#products"}}]}</script>
 </head>
@@ -553,6 +575,15 @@ footer{background:var(--teal-800);color:rgba(255,255,255,.7);padding:50px 0 26px
 
 <div id="starfield" aria-hidden="true"></div>
 <div id="cloudfield" aria-hidden="true"></div>
+<div id="leaffield" aria-hidden="true"></div>
+
+<div id="seasonBanner" class="season-banner">
+  <div class="container season-banner-inner">
+    <span class="season-ico">🍂</span>
+    <span class="season-text" data-i18n="season_banner_text">Kuz mavsumi boshlandi — immunitetni oldindan mustahkamlang.</span>
+    <button type="button" class="season-btn" onclick="openModal('dspray')" data-i18n="season_banner_btn">D-Spray bilan tanishing</button>
+  </div>
+</div>
 
 <header id="siteHeader">
   <div class="nav-inner container">
@@ -1157,6 +1188,8 @@ const LOGO_IMG = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAFYCAYAAADD
 /* ================= I18N ================= */
 const I18N = {
   uz: {
+    season_banner_text: "Kuz mavsumi boshlandi — immunitetni oldindan mustahkamlang.",
+    season_banner_btn: "D-Spray bilan tanishing",
     factories_title: "Ishlab chiqaruvchi zavodlar",
     factories_intro: "Mahsulotlarimiz xalqaro sifat standartlariga ega yetakchi zavodlarda ishlab chiqariladi.",
     factory_gh_loc: "Istanbul, Turkiya",
@@ -1215,6 +1248,8 @@ const I18N = {
     job_apply:"Ariza topshirish", job_duties:"Vazifalar", job_reqs:"Talablar",
   },
   ru: {
+    season_banner_text: "Наступает осень — самое время позаботиться об иммунитете.",
+    season_banner_btn: "Узнать про D-Spray",
     factories_title: "Заводы-производители",
     factories_intro: "Наша продукция производится на ведущих заводах с международными стандартами качества.",
     factory_gh_loc: "Стамбул, Турция",
@@ -1273,6 +1308,8 @@ const I18N = {
     job_apply:"Откликнуться", job_duties:"Обязанности", job_reqs:"Требования",
   },
   en: {
+    season_banner_text: "Autumn is here — time to strengthen your immunity in advance.",
+    season_banner_btn: "Discover D-Spray",
     factories_title: "Manufacturing plants",
     factories_intro: "Our products are manufactured at leading facilities with international quality standards.",
     factory_gh_loc: "Istanbul, Turkey",
@@ -1618,20 +1655,24 @@ function openModal(key){
       <div class="leaflet-note"><strong>${dict.note_label}:</strong> ${dict.doctor_note}</div>
     </div>
   `;
-  document.getElementById("leafletCloseBtn").addEventListener("click", closeModal);
+  document.getElementById("leafletCloseBtn").addEventListener("click", ()=>closeModal());
   document.getElementById("modalOverlay").classList.add("open");
   document.body.style.overflow = "hidden";
   const newUrl = window.location.pathname + window.location.search + "#mahsulot-" + key;
-  if(window.location.hash !== "#mahsulot-" + key){
-    history.pushState({productKey: key}, "", newUrl);
-  }
+  try{
+    if(window.location.hash !== "#mahsulot-" + key){
+      history.pushState({productKey: key}, "", newUrl);
+    }
+  }catch(e){ /* sandbox/iframe (masalan preview) da manzilni o'zgartirib bo'lmaydi — modal baribir ishlaydi */ }
 }
 function closeModal(keepHash){
   document.getElementById("modalOverlay").classList.remove("open");
   document.body.style.overflow = "";
-  if(!keepHash && window.location.hash.indexOf("#mahsulot-") === 0){
-    history.pushState({}, "", window.location.pathname + window.location.search);
-  }
+  try{
+    if(!keepHash && window.location.hash.indexOf("#mahsulot-") === 0){
+      history.pushState({}, "", window.location.pathname + window.location.search);
+    }
+  }catch(e){ /* sandbox/iframe da e'tiborsiz qoldiriladi */ }
 }
 document.getElementById("modalOverlay").addEventListener("click", (e)=>{
   if(e.target.id === "modalOverlay") closeModal();
@@ -1743,16 +1784,19 @@ function renderCareers(){
 /* ================= NEWS (sample, static per language) ================= */
 const NEWS = {
   uz:[
+    {d:"2026 — Avgust", t:"Kuz mavsumiga tayyorgarlik: immunitet kampaniyasi boshlandi", p:"Kunlar qisqarishi bilan D-Spray (Vitamin D3) va boshqa immunitetni qo'llab-quvvatlovchi mahsulotlarimizga talab ortmoqda. Dorixonalardan so'rang."},
     {d:"2026 — Iyun", t:"ANT GROUP mahsulotlar katalogi 29 nomga yetdi", p:"Bolalar, ayollar va erkaklar salomatligi yo'nalishlarida yangi mahsulotlar ishlab chiqarishga topshirildi."},
     {d:"2026 — May", t:"«5 Героев» bolalar seriyasi taqdimoti", p:"Bolalar rivojlanishini qo'llab-quvvatlovchi 5 ta yangi marmelad mahsuloti mijozlarga taqdim etildi."},
     {d:"2026 — Mart", t:"Sifat nazorati tizimi kengaytirildi", p:"Barcha mahsulotlar uchun qo'shimcha laboratoriya tekshiruvlari joriy etildi."},
   ],
   ru:[
+    {d:"Август 2026", t:"Готовимся к осени: стартовала кампания по укреплению иммунитета", p:"С уменьшением светового дня растёт спрос на D-Spray (витамин D3) и другие продукты для поддержки иммунитета. Уточняйте в аптеках."},
     {d:"Июнь 2026", t:"Каталог ANT GROUP пополнился до 29 наименований", p:"В производство запущены новые продукты для здоровья детей, женщин и мужчин."},
     {d:"Май 2026", t:"Презентация детской серии «5 Героев»", p:"Клиентам представлены 5 новых мармеладных продуктов для поддержки развития детей."},
     {d:"Март 2026", t:"Расширена система контроля качества", p:"Для всей продукции введены дополнительные лабораторные проверки."},
   ],
   en:[
+    {d:"August 2026", t:"Getting ready for autumn: immune support campaign launched", p:"As daylight hours shorten, demand is growing for D-Spray (Vitamin D3) and other immune-support products. Ask at pharmacies."},
     {d:"June 2026", t:"ANT GROUP catalog reaches 29 products", p:"New products supporting children's, women's and men's health have gone into production."},
     {d:"May 2026", t:"'5 Heroes' kids series launched", p:"5 new gummy products supporting children's development were introduced to customers."},
     {d:"March 2026", t:"Quality control system expanded", p:"Additional lab testing has been introduced across the entire product range."},
@@ -1855,6 +1899,28 @@ function renderDailyProduct(){
     const delay = (-Math.random()*5).toFixed(2);
     const maxOp = (Math.random()*0.5 + 0.5).toFixed(2);
     html += `<span class="star" style="top:${top}%;left:${left}%;width:${size}px;height:${size}px;animation-duration:${dur}s;animation-delay:${delay}s;--max-op:${maxOp};"></span>`;
+  }
+  field.innerHTML = html;
+})();
+
+/* ================= LEAFFIELD (kuz mavsumi) ================= */
+(function(){
+  const field = document.getElementById("leaffield");
+  if(!field) return;
+  const palette = ["#D9752B","#C4501F","#E8A33D","#A6461E","#D68B1F","#B85C1F"];
+  const leafSVG = (color)=> `<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 2C9 8 4 14 4 20a12 12 0 0 0 24 0c0-6-5-12-12-18z" fill="${color}"/><path d="M16 4v24" stroke="rgba(0,0,0,.18)" stroke-width="1.2"/></svg>`;
+  const count = 22;
+  let html = "";
+  for(let i=0;i<count;i++){
+    const left = (Math.random()*100).toFixed(2);
+    const size = (Math.random()*14 + 14).toFixed(1);
+    const dur = (Math.random()*10 + 12).toFixed(2);
+    const delay = (-Math.random()*22).toFixed(2);
+    const drift = (Math.random()*140 - 70).toFixed(0);
+    const spin = (Math.random()*360 + 200).toFixed(0);
+    const color = palette[Math.floor(Math.random()*palette.length)];
+    const opacity = (Math.random()*0.35 + 0.45).toFixed(2);
+    html += `<span class="leaf" style="left:${left}%;width:${size}px;height:${size}px;opacity:${opacity};animation-duration:${dur}s;animation-delay:${delay}s;--drift:${drift}px;--spin:${spin}deg;">${leafSVG(color)}</span>`;
   }
   field.innerHTML = html;
 })();
